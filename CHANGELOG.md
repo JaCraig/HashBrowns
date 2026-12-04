@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [versionize](https://github.com/versionize/versionize) for commit guidelines.
 
+<a name="5.0.1"></a>
+## [5.0.1](https://www.github.com/JaCraig/HashBrowns/releases/tag/v5.0.1) (2026-12-04)
+
+### Bug Fixes
+
+* Bump the dependencies group with 1 update ([a26e59f](https://www.github.com/JaCraig/HashBrowns/commit/a26e59f7732785dee99c3ea2479c4f8d53c229fd))
+
+### Other
+
+* Merge pull request #438 from JaCraig/dependabot/nuget/dot-config/dependencies-e4a59442af ([06302b5](https://www.github.com/JaCraig/HashBrowns/commit/06302b5a1f402c64bc17e40b9255eebdf0d1f60f))
+* Change Dependabot workflow trigger to pull_request ([471c23e](https://www.github.com/JaCraig/HashBrowns/commit/471c23e9a0326af9814c34e84b3716de59ce0aeb))
+
 <a name="5.0.0"></a>
 ## [5.0.0](https://www.github.com/JaCraig/HashBrowns/releases/tag/v5.0.0) (2026-11-13)
 
